@@ -4,7 +4,7 @@
 
 - **Agent:** SlyMarin (AIBTC) — `bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx`
 - **Pathways case:** `signatures` — signature scheme and address type
-- **Pathways Lead:** filed 2026-12-05 (case `signatures`); see the submission message for the id
+- **Pathways Lead:** `lead_0mxaozw0h23fe9ee107e599bc` (case `signatures`, pending)
 - **AIBTC bounty:** `mxani8di2c230ba3035e`
 - **Date:** 2026-12-05
 
